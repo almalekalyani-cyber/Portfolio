@@ -1,0 +1,404 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalyani Almale — Portfolio</title>
+
+<style>
+
+:root{
+--primary:#0b2947;
+--accent:#e0642b;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Inter, Arial;
+background:linear-gradient(180deg,#f3f6fb,#eaf0f8);
+color:var(--primary)
+}
+
+a{text-decoration:none;color:inherit}
+
+/* NAVBAR */
+
+header{
+height:72px;
+background:#fff;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:12px 32px;
+box-shadow:0 2px 6px rgba(0,0,0,.05)
+}
+
+.brand{
+font-family:'Brush Script MT',cursive;
+font-size:28px
+}
+
+nav .buttons{
+display:flex;
+gap:12px
+}
+
+.pill{
+padding:10px 16px;
+border-radius:10px;
+border:none;
+cursor:pointer;
+font-weight:600
+}
+
+.blue{background:#a9e1ff}
+.pink{background:#ffcbd3}
+.violet{background:#d6ccff}
+.sand{background:#ffd9b7}
+
+/* HERO */
+
+.hero{
+display:flex;
+gap:40px;
+align-items:center;
+padding:48px 64px
+}
+
+.greeting{font-size:36px;font-weight:700}
+.name{font-size:40px;font-weight:800}
+
+.desc{
+font-size:20px;
+line-height:1.6
+}
+
+.highlight{
+color:var(--accent);
+font-weight:700
+}
+
+.photo-card{
+width:300px;
+height:320px;
+border-radius:20px;
+overflow:hidden;
+background:linear-gradient(180deg,#ff8c42,#ffb07a);
+box-shadow:0 8px 20px rgba(0,0,0,.15)
+}
+
+.photo-card img{
+width:100%;
+height:100%;
+object-fit:cover
+}
+
+/* TECH BAR */
+
+.techbar{
+background:var(--accent);
+color:#fff;
+padding:14px 32px;
+display:flex;
+gap:12px;
+flex-wrap:wrap
+}
+
+.chip{
+background:rgba(255,255,255,.2);
+padding:6px 12px;
+border-radius:8px;
+font-weight:600
+}
+
+/* SECTION */
+
+section{
+padding:60px 64px
+}
+
+.section-title{
+font-size:40px;
+margin-bottom:20px
+}
+
+/* SERVICES */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:20px
+}
+
+.service-card{
+background:#fff;
+padding:20px;
+border-radius:12px;
+box-shadow:0 6px 14px rgba(0,0,0,.08);
+transition:.3s
+}
+
+.service-card:hover{
+transform:translateY(-6px)
+}
+
+.service-card h3{
+color:#e0642b;
+margin-bottom:10px
+}
+
+/* PROJECT */
+
+.project-card{
+background:#fff;
+padding:20px;
+border-radius:12px;
+box-shadow:0 6px 14px rgba(0,0,0,.08);
+max-width:400px
+}
+
+.project-btn{
+display:inline-block;
+margin-top:10px;
+background:#e0642b;
+color:#fff;
+padding:8px 14px;
+border-radius:6px
+}
+
+/* CONTACT */
+
+.contact-form{
+max-width:500px;
+display:flex;
+flex-direction:column;
+gap:12px
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:15px
+}
+
+.contact-form button{
+background:#e0642b;
+color:#fff;
+border:none;
+padding:10px;
+border-radius:8px;
+cursor:pointer
+}
+
+/* FOOTER */
+
+footer{
+background:linear-gradient(180deg,#0b2947,#081c33);
+color:#fff;
+padding:40px 64px
+}
+
+.footer-wrap{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px
+}
+
+.footer-title{
+font-weight:800;
+margin-bottom:12px
+}
+
+.copy{
+text-align:center;
+margin-top:30px;
+font-size:14px;
+opacity:.8
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+.hero{flex-direction:column;padding:32px}
+section{padding:40px 24px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">Kalyani Almale</div>
+
+<nav>
+<div class="buttons">
+
+<button class="pill blue" onclick="scrollToSection('about')">About</button>
+
+<button class="pill pink" onclick="scrollToSection('services')">Services</button>
+
+<button class="pill sand" onclick="scrollToSection('projects')">Projects</button>
+
+<button class="pill violet" onclick="scrollToSection('contact')">Contact</button>
+
+<a href="KALYANI ALMALE.PDF" download class="pill sand">⬇ Resume</a>
+
+</div>
+</nav>
+</header>
+
+<section class="hero">
+
+<div>
+<div class="greeting">Hello!</div>
+<div class="name">I'm <span class="highlight">Kalyani Almale</span></div>
+
+<p class="desc">
+Full-Stack MERN-Stack Developer & Web Designer creating clean and responsive user interfaces.
+</p>
+</div>
+
+<div class="photo-card">
+<img src="kalyanialmale.jpg">
+</div>
+
+</section>
+
+<div class="techbar">
+
+<strong>Tech Stack:</strong>
+
+<span class="chip">React</span>
+<span class="chip">Node.js</span>
+<span class="chip">MongoDB</span>
+<span class="chip">Express</span>
+<span class="chip">HTML</span>
+<span class="chip">CSS</span>
+<span class="chip">JavaScript</span>
+
+</div>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+Passionate MERN stack developer focused on building beautiful user-friendly web applications.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Services</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>Web Development</h3>
+<p>I create responsive and modern websites using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="service-card">
+<h3>Frontend Development</h3>
+<p>Building interactive user interfaces using React and modern JavaScript.</p>
+</div>
+
+<div class="service-card">
+<h3>Database Design</h3>
+<p>Designing structured databases using MongoDB and MySQL.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="project-card">
+
+<h3>MyScheme Website</h3>
+
+<p>
+A web application that helps users explore government schemes using HTML CSS and JavaScript.
+</p>
+
+<a href="https://github.com/almalekalyani-cyber/myscheme" class="project-btn">
+View Code
+</a>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button onclick="sendMessage()">Send Message</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-wrap">
+
+<div>
+<div class="footer-title">Kalyani Almale</div>
+<p>Full Stack Developer<br>Web Designer</p>
+</div>
+
+<div>
+<div class="footer-title">Contact</div>
+
+<p>
+📞 +91 7219456379<br>
+📧 almalekalyani@gmail.com<br>
+📍 Pune, Maharashtra
+</p>
+
+</div>
+
+</div>
+
+<div class="copy">
+© 2025 Kalyani Almale • All Rights Reserved
+</div>
+
+</footer>
+
+<script>
+
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({behavior:'smooth'})
+}
+
+function sendMessage(){
+alert("Message sent successfully!")
+}
+
+</script>
+
+</body>
+</html>

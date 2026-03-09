@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee and Company Table</title>
+</head>
+<body bgcolor="lightyellow">
+
+    <h2>Employee Details</h2>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr bgcolor="lightblue">
+            <td>ID</td>
+            <td>Name</td>
+            <td>Salary</td>
+            <td>roespan ="6 p <br>L<br>c<br>d<e></td>
+            <td>company</td>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Riya</td>
+            <td>30,000</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Kalyani</td>
+            <td>40,000</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Radha</td>
+            <td>35,000</td>
+            <td>No</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Company List</h2>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr bgcolor="lightgreen">
+            <th>Company Name</th>
+            <th>Website</th>
+        </tr>
+        <tr>
+            <td>TCS</td>
+            <td><a href="https://www.tcs.com"  img="Visit TCS</a></td>
+        </tr>
+        <tr>
+            <td>Infosys</td>
+            <td><a href="https://www.infosys.com" img="">Visit Infosys</a></td>
+        </tr>
+        <tr>
+            <td>Wipro</td>
+            <td><a href="https://www.wipro.com" img="_blank">Visit Wipro</a></td>
+        </tr>
+    </table>
+</body>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6x6 Chess Board</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin: 20px;
+        }
+        td {
+            width: 60px;
+            height: 60px;
+        }
+        .black {
+            background-color: black;
+        }
+        .white {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <h2>6 x 6 Chess Board</h2>
+    <table border="1">
+        <!-- Row 1 -->
+        <tr>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+        </tr>
+        <!-- Row 2 -->
+        <tr>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+        </tr>
+        <!-- Row 3 -->
+        <tr>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+        </tr>
+        <!-- Row 4 -->
+        <tr>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+        </tr>
+        <!-- Row 5 -->
+        <tr>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+        </tr>
+        <!-- Row 6 -->
+        <tr>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+            <td class="black"></td>
+            <td class="white"></td>
+        </tr>
+    </table>
+</body>
+</html>
+
